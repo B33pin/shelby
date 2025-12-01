@@ -1,0 +1,33 @@
+{
+  "name": "shelby-uploader",
+  "version": "1.0.0",
+  "description": "Shelby video uploader with speed measurement and media player",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@aptos-labs/ts-sdk": "^5.1.5",
+    "@shelby-protocol/player": "^0.1.0",
+    "@shelby-protocol/sdk": "^0.0.7",
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.7",
+    "autoprefixer": "^10.4.22",
+    "next": "^16.0.6",
+    "postcss": "^8.5.6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "shaka-player": "^4.16.10",
+    "tailwindcss": "^4.1.17",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.17"
+  }
+}
